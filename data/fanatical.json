@@ -1,0 +1,118 @@
+{
+  "slug": "fanatical",
+  "name": "Fanatical",
+  "tagline": "Emotes with audio, ragdolls, UI styles, kill sounds, instant replay, emoji chat and media control in one menu, shared with other players.",
+  "icon": "/assets/fanatical.png",
+  "side": "Client",
+  "categories": [
+    "Utility",
+    "Social",
+    "Cosmetic",
+    "Audio",
+    "Client"
+  ],
+  "license": "All-Rights-Reserved",
+  "links": {},
+  "description": [
+    "Fanatical is a client-side feature pack for Minecraft Java (Fabric). Every feature has its own page in one menu and can be switched off and tuned, and the whole interface re-tints to your theme colour. Open it from the **Fanatical** button on the title and pause screens, with **Right Shift**, or with `/fanatical`.",
+    {
+      "heading": "Features"
+    },
+    {
+      "list": [
+        "**Emotes:** an emote wheel (default `B`), Emotecraft `.json` / `.emotecraft` emotes, and your own emotes with sound cues. Other Fanatical players see and hear them.",
+        "**Ragdolls:** mobs and players fall as physics bodies when they die, react to hits, explosions and wind bursts, keep their armour, and can be shoved or punched. Player ragdolls look the same for everyone with the mod.",
+        "**UI Styles:** restyle chat, the death screen and the health bar as Garry's Mod, GTA V, Fortnite (OG) or Fortnite (New). Off by default.",
+        "**Custom Sounds:** your own OGG, WAV or MP3 plays when you kill something, from where the body falls, with an optional Kill on Beat build-up.",
+        "**Instant Replay:** watch your kills again from a camera you choose. It is built locally from what your game already saw and never touches the server.",
+        "**Emoji Chat:** Discord-style `:shortcodes:` and emoji from other players show as full-colour emoji in chat.",
+        "**Media Control:** a panel and now-playing popup on the title and pause screens for whatever is playing on your computer (Spotify, browser tabs, VLC). Windows works as it is; Linux needs `playerctl`."
+      ]
+    },
+    {
+      "heading": "Online features"
+    },
+    "On by default, with a switch under *General > Online features*. On multiplayer servers (the server does not need the mod), players who both have Fanatical share their emotes with audio, player ragdolls, GTA V hurt sounds (when both have them on), and get one chat reminder per launch when a newer version is out. On multiplayer servers the ragdoll physics settings are fixed to their defaults so bodies look the same for everyone.",
+    "**What the Fanatical API sees:** your account name and ID, your IP address, the IDs of other players near you (not which server you are on), and what you share. Nothing is stored on disk. You are verified the way a server join is, so your login token only ever goes to Mojang. The connection to the API is not encrypted.",
+    {
+      "heading": "Good to know"
+    },
+    {
+      "list": [
+        "Needs Fabric Loader and the Fabric API. Each download covers one Minecraft version (1.21.11, 26.1.x, 26.2 or 26.3); pick your version and the site gives you the right file.",
+        "If you have the old Emoji Chat or Media Control mods, remove them: both are built into Fanatical.",
+        "The GTA V radar can use Xaero's Minimap if it is installed (26.x builds).",
+        "Settings are saved to `config/fanatical.json`."
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/fanatical-1.png",
+      "caption": "The Fanatical menu"
+    },
+    {
+      "src": "/assets/fanatical-2.png",
+      "caption": "The emote wheel"
+    },
+    {
+      "src": "/assets/fanatical-3.png",
+      "caption": "Ragdolls"
+    },
+    {
+      "src": "/assets/fanatical-4.png",
+      "caption": "Instant Replay, High Up camera"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-06",
+      "channel": "release",
+      "changelog": [
+        "First release: emotes, ragdolls, UI styles, custom sounds, instant replay, emoji chat and media control in one menu",
+        "Online features: other players see and hear your emotes and see your ragdolls on any server, hear your GTA V hurt sounds, and get a one-time update reminder"
+      ],
+      "files": [
+        {
+          "loader": "fabric",
+          "mc": [
+            "1.21.11"
+          ],
+          "name": "fanatical-1.0.0-fabric-1.21.11.jar",
+          "release": "fanatical-v1.0.0",
+          "size": 5263810
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.1",
+            "26.1.1",
+            "26.1.2"
+          ],
+          "name": "fanatical-1.0.0-fabric-26.1.2.jar",
+          "release": "fanatical-v1.0.0",
+          "size": 5268805
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.2"
+          ],
+          "name": "fanatical-1.0.0-fabric-26.2.jar",
+          "release": "fanatical-v1.0.0",
+          "size": 5268922
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.3"
+          ],
+          "name": "fanatical-1.0.0-fabric-26.3.jar",
+          "release": "fanatical-v1.0.0",
+          "size": 5269752
+        }
+      ]
+    }
+  ]
+}
