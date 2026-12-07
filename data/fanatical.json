@@ -81,7 +81,7 @@
           ],
           "name": "fanatical-1.0.0-fabric-1.21.11.jar",
           "release": "fanatical-v1.0.0",
-          "size": 5263930
+          "size": 5264647
         },
         {
           "loader": "fabric",
@@ -92,7 +92,7 @@
           ],
           "name": "fanatical-1.0.0-fabric-26.1.2.jar",
           "release": "fanatical-v1.0.0",
-          "size": 5268934
+          "size": 5269638
         },
         {
           "loader": "fabric",
@@ -101,7 +101,7 @@
           ],
           "name": "fanatical-1.0.0-fabric-26.2.jar",
           "release": "fanatical-v1.0.0",
-          "size": 5269049
+          "size": 5269753
         },
         {
           "loader": "fabric",
@@ -110,7 +110,7 @@
           ],
           "name": "fanatical-1.0.0-fabric-26.3.jar",
           "release": "fanatical-v1.0.0",
-          "size": 5269953
+          "size": 5270657
         }
       ]
     }
