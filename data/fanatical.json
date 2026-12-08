@@ -66,6 +66,57 @@
   ],
   "versions": [
     {
+      "version": "1.1.0",
+      "date": "2026-12-08",
+      "channel": "release",
+      "changelog": [
+        "Watching someone emote no longer bends your own hand",
+        "26.3: Escape closes the death animation again",
+        "Garry's Mod style: the third-person view of your body now shows when a server respawns you by itself",
+        "Also includes the fixes added to 1.0.0 after release: mouse clicks on 26.3, ragdolls that kept spinning, and spectators moving ragdolls"
+      ],
+      "files": [
+        {
+          "loader": "fabric",
+          "mc": [
+            "1.21.11"
+          ],
+          "name": "fanatical-1.1.0-fabric-1.21.11.jar",
+          "release": "fanatical-v1.1.0",
+          "size": 5264965
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.1",
+            "26.1.1",
+            "26.1.2"
+          ],
+          "name": "fanatical-1.1.0-fabric-26.1.2.jar",
+          "release": "fanatical-v1.1.0",
+          "size": 5269961
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.2"
+          ],
+          "name": "fanatical-1.1.0-fabric-26.2.jar",
+          "release": "fanatical-v1.1.0",
+          "size": 5270075
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.3"
+          ],
+          "name": "fanatical-1.1.0-fabric-26.3.jar",
+          "release": "fanatical-v1.1.0",
+          "size": 5270983
+        }
+      ]
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-06",
       "channel": "release",
