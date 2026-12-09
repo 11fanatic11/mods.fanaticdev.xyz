@@ -22,6 +22,7 @@
         "**Spectator audio:** when you `/spectate` someone, you hear the song from the point they are at. Without the mod spectators hear nothing.",
         "**Make Songs Clean:** switch it on in the server's settings menu and every swear word and slur in a song is cut out of the audio and replaced by a bleep (a Minecraft sound, pitched to the song's tempo), and starred out of your lyrics. Only works with this mod installed.",
         "**Pause menu pauses the song:** open the pause menu (or alt-tab) and your song stops, with the notes frozen and no misses; when you close it a 3-2-1 plays and the song carries on from the same spot. Needs a RhythmCraft server that supports it.",
+        "**Edge glow:** on servers with stage effects on, a soft glow around the screen edges follows the music: sides on the kick, top on the snare, all edges on a drop, lane colour on a perfect, red on a miss. Never over the middle of the screen; can be turned off in config/rhythmclient.json.",
         "**Key hints:** the key names shown on the pads and in menus show your lane keys while the mod is active.",
         "Only acts on the RhythmCraft stage world, and not while a menu is open. Players without the mod can still play with hotbar keys 1-4."
       ]
@@ -40,6 +41,53 @@
   ],
   "gallery": [],
   "versions": [
+    {
+      "version": "1.6.0",
+      "date": "2026-12-10",
+      "channel": "release",
+      "changelog": [
+        "New: screen-edge glow that follows the music on RhythmCraft servers with stage effects on. The sides pulse on every kick, the top on the snare, all edges light up when the music drops, the bottom flashes in the lane's colour on a perfect hit and the edges blush red on a miss",
+        "It only tints the outer edges of the screen at low opacity, never the middle where the notes are. Turn it off with \"edgeGlow\": false or weaken it with \"glowStrength\" (0 to 1) in config/rhythmclient.json"
+      ],
+      "files": [
+        {
+          "loader": "fabric",
+          "mc": [
+            "1.21.11"
+          ],
+          "name": "RhythmClient-mc1.21.11-1.6.0.jar",
+          "release": "rhythmclient-v1.6.0",
+          "size": 39454
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.1.2"
+          ],
+          "name": "RhythmClient-mc26.1.2-1.6.0.jar",
+          "release": "rhythmclient-v1.6.0",
+          "size": 40179
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.2"
+          ],
+          "name": "RhythmClient-mc26.2-1.6.0.jar",
+          "release": "rhythmclient-v1.6.0",
+          "size": 40221
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.3"
+          ],
+          "name": "RhythmClient-mc26.3-1.6.0.jar",
+          "release": "rhythmclient-v1.6.0",
+          "size": 40221
+        }
+      ]
+    },
     {
       "version": "1.5.0",
       "date": "2026-11-25",
