@@ -1,7 +1,7 @@
 {
   "slug": "minephone",
   "name": "MinePhone",
-  "tagline": "A working phone for Minecraft: your own number, real voice calls, texts with emoji, voicemail and a camera for photos and selfies.",
+  "tagline": "A working phone for Minecraft on the Telecraft network: calls, group chats, FaceTime, video, voice messages and texts.",
   "icon": "/assets/minephone.png",
   "side": "Client",
   "categories": [
@@ -12,45 +12,101 @@
   "license": "MIT",
   "links": {},
   "description": [
-    "MinePhone gives every player a **working phone**. You get your own permanent 9 digit phone number tied to your Minecraft account, so nobody can pretend to be you, and you can call, text, send photos and leave voicemail for other MinePhone players, in single player and on any server.",
-    "Press **K** (you can change the key in Controls) and the phone slides up from the bottom right of the screen. Press it again and it slides away. When a text or a call comes in, the top of the phone pops up for a few seconds so you can see who it is.",
+    "MinePhone gives you a **working phone** in Minecraft. It now runs on **Telecraft**, a phone network for Minecraft phone mods: you get one number, and you can call and text people whether they use MinePhone or another approved Telecraft phone mod, in single player and on any server.",
+    "Press **K** (you can change the key in Controls) and the phone slides up from the bottom right of the screen. When a text or a call comes in, the top of the phone pops up so you can see who it is.",
+    "**Do not use MinePhone to call emergency services or real phone numbers.** It only reaches other Telecraft phones. In an emergency, use a real telephone.",
     {
-      "heading": "Features"
+      "heading": "New in 0.8.0"
     },
     {
       "list": [
-        "Your own phone number (9 digits with a check digit, so typos are caught), created in a short setup the first time you open the phone",
-        "Real voice calls over the internet, with a keypad, mute, an in-call keypad, key tones when you dial, and a volume control that goes up to **300%** for when the game is loud",
-        "Voicemail, with a PIN you choose during setup, a pop-up when you get a new one, and a list of recent calls with missed call badges. From the list you can text someone or save them as a contact in one tap",
-        "Text messages with unread counts, retry for failed texts and a sound when a new one arrives. Texts and voicemails you missed while the game was closed are summed up in one pop-up when you join a world",
-        "**Emoji**: built in, nothing else to install. Emoji show as full colour pictures in your chats and the phone has an emoji picker (recent emoji, search by name). Emoji go out as real emoji characters, so friends without the mod still get them",
-        "**Camera app**: take photos with the back camera or selfies (flip the camera, optional 3 second timer), browse your gallery, and send a photo from any chat. Tap any photo to open it big and sharp across the whole game window",
-        "**Verified photos**: only an unchanged original from the camera can be sent. The photo is registered the moment it is taken, so a file that was swapped or edited afterwards is refused, and received photos are marked as verified camera photos",
-        "**MinePhone badge**: a small phone icon in front of the name of every player who uses MinePhone, in the tab list and on name tags. You can turn your own badge off",
-        "Contacts: save people under any name you like, and share your name and picture with a friend as a contact card. Until you save someone or they share their contact, they only show as a number, so a number never gives away who owns it",
-        "**Hidden numbers**: every number the phone shows is hidden except its first digit until you tap it (in lists, tap the small eye)",
-        "**Do Not Disturb** (no pop-ups or sounds, calls go to voicemail), **silent mode** (no ringtone or message sound), and a blocked numbers list where you can block and unblock people",
-        "**Lock screen** (no passcode): unlock with a swipe up, a slide from left to right, or a double tap on the padlock, each with its own animation. It shows the time, the **weather and biome you are in**, what you missed and what is playing",
-        "**Wallpapers**: seven built-in pictures, your own PNG or JPG files, or any photo from the Camera app, on the home screen and the lock screen",
-        "**Now Playing**: see what is playing on your computer (Spotify, a browser tab, VLC and more) with its cover art, and pause, skip or jump around in the song. Windows and Linux",
-        "**Cookies**: a small Cookie Clicker style game with buildings, upgrades and golden cookies that keeps baking while the game is open",
-        "**Quiet game on calls**: the game volume drops to 10% while you are on a call and comes back afterwards (you can turn it off)",
-        "Edit your display name and picture at any time (the name can change once a day)",
-        "Signal bars that follow your ping to the service, and \"No Service\" when it cannot be reached",
-        "Pick a ringtone from six built-in ones (or the message sound), or drop your own .mp3 or .wav files into the sounds folders, and a 12 hour or 24 hour clock",
-        "Keybinds to answer (Y) and hang up (N) without opening the phone, all rebindable",
-        "The mod tells you in chat when a newer version is available, and nothing else is ever sent to your chat"
+        "**Telecraft**: a new phone network, with numbers in your country's real mobile format",
+        "**Group chats** with names, pictures, admins and invitations, plus reactions, replies, pinned messages, editing and deleting",
+        "**Voice messages** with a waveform, seeking and 1x, 1.5x or 2x playback",
+        "**FaceTime** and **group calls**, voice or video, for up to 8 people",
+        "**Videos** up to 60 seconds at 720p, and **GIFs**",
+        "A **Privacy Centre**",
+        "**Vivecraft** support: hold the phone in VR and touch it with your finger",
+        "**Minecraft 26.4** support"
       ]
     },
+    {
+      "heading": "Telecraft"
+    },
+    {
+      "list": [
+        "A number of your own, in your country's real mobile format. It is tied to your Minecraft account and is the same in every Telecraft phone mod",
+        "Set up once: a short setup gets your number. If you already have a Telecraft number from another phone mod, it is used automatically",
+        "Signal bars that follow your connection, \"Searching...\" while connecting and \"No Service\" when Telecraft cannot be reached",
+        "Nobody sees your Minecraft name. An unknown number shows where it is from, and people only get your display name and picture if you share your contact"
+      ]
+    },
+    {
+      "heading": "Calls"
+    },
+    {
+      "list": [
+        "Real voice calls, with a keypad, mute, key tones and a volume control up to **300%**",
+        "**FaceTime**: live video in a phone-shaped picture, showing you as the front camera sees you. You can flip it, turn the camera off, or put the phone away and keep a small window",
+        "**Group calls**, voice or video, for up to 8 people, with a participant list and host controls",
+        "Voicemail with a PIN, recent calls with missed call badges, and Answer (Y) and Hang up (N) keys",
+        "The game gets quieter while you are on a call (you can turn that off)"
+      ]
+    },
+    {
+      "heading": "Messages"
+    },
+    {
+      "list": [
+        "Texts with unread counts and a sound, and one summary of what you missed when you join a world",
+        "**Group chats** for up to 32 people: invitations, admins, names, pictures and per-group notifications",
+        "Reactions, replies and up to 5 pinned messages in a chat. Edit a message for 24 hours, delete it for everyone for 48 hours",
+        "**Voice messages** up to 5 minutes",
+        "**Videos and photos** from the in-game camera. Videos carry the game sound and, if you want, your microphone. Photos are marked as verified camera photos",
+        "**GIF** search (powered by KLIPY) and built-in **emoji**",
+        "Contact cards, so friends can save you with your name and picture"
+      ]
+    },
+    {
+      "heading": "Privacy and safety"
+    },
+    {
+      "list": [
+        "A **Privacy Centre**: choose who can message you, call you and add you to groups",
+        "Block and report numbers, and see the computers your number has been used on",
+        "Save a copy of your data, erase your messages or delete your account",
+        "Your numbers and saved contacts' numbers are hidden until you tap them",
+        "Do Not Disturb and silent mode"
+      ]
+    },
+    {
+      "heading": "And the rest"
+    },
+    {
+      "list": [
+        "A camera with selfies and a timer, and a full-window photo viewer",
+        "A lock screen (swipe up, slide or double tap) with the weather and biome, and wallpapers including your own pictures",
+        "**Now Playing**: see and control the music on your computer (Windows and Linux)",
+        "**Cookies**, a small clicker game",
+        "Ringtones and message sounds, including your own .mp3 or .wav files, and copying your microphone and speaker from Simple Voice Chat",
+        "A choice of language for Telecraft's spoken prompts and service texts (the phone's screens are in English)",
+        "A MinePhone badge next to other users in the tab list and on name tags (you can turn yours off)"
+      ]
+    },
+    {
+      "heading": "Vivecraft"
+    },
+    "Playing standing up in VR, the phone sits in your off hand and you touch it with the fingertip of your other hand: push to tap, slide to scroll or unlock. Text boxes open the VR keyboard. Bind the MinePhone key in Vivecraft to open it. Seated mode keeps the normal floating screen.",
     {
       "heading": "What you need"
     },
     {
       "list": [
-        "A genuine, logged-in Minecraft account (the phone checks this with Mojang, so cracked clients cannot register)",
-        "An internet connection: calls, voicemail, texts and photos go through the MinePhone service, so there is nothing to set up on servers",
-        "A microphone and speakers or a headset for calls",
-        "**Fabric** and **Fabric API**. Each download covers one range of Minecraft versions, so pick your version and the site gives you the right file"
+        "A genuine, signed-in Microsoft Minecraft account. Cracked accounts cannot register",
+        "No VPN or proxy: Telecraft refuses them, so turn yours off to use the phone",
+        "An internet connection. There is nothing to install on servers",
+        "A microphone and speakers or a headset for calls and voice messages",
+        "**Fabric** and **Fabric API**. Pick your Minecraft version to get the right file"
       ]
     },
     {
@@ -58,78 +114,90 @@
     },
     {
       "list": [
-        "Texting, photos and signing in only work with other MinePhone users, and each number belongs to one Minecraft account for good",
-        "The camera hides the phone and the HUD for an instant to take the picture, and a selfie turns the game camera around for that moment",
-        "Call audio is not encrypted yet (the connection setup is). Only call people you would talk to in public voice chat",
-        "Blocking stops texts at the server and declines calls on your side. Blocked numbers cannot text you, and you can report a chat from its menu",
+        "If you used an older MinePhone, you get a new number. Your settings, wallpapers, cookies and camera photos carry over",
+        "Telecraft is a game service run by a hobbyist, not a real telephone company",
+        "Messages are not end-to-end encrypted and call audio is not encrypted. The operator can read messages when needed, for example to act on a report",
+        "Messages, including photos, videos and voice messages, are deleted from Telecraft after 30 days",
+        "Telecraft checks your internet address to find your country and area and to refuse VPNs. Your number shows others your country and, in some countries, your region",
+        "Searching for a GIF, or opening a chat that has one, connects your computer to KLIPY, which then sees your internet address",
+        "On a FaceTime or video call, the other people see your game world and character live",
+        "Only official, unmodified builds of MinePhone can sign in",
         "There is no echo cancellation, so a headset sounds much better than speakers",
-        "Some launchers ship a trimmed Java without audio support. If calls are silent, use a launcher with a full Java 21 or 25 runtime",
-        "Now Playing reads your computer's media controls through a small helper script that runs on your computer only (PowerShell on Windows, playerctl on Linux). Nothing about it is sent online, and it only starts after you open the app",
-        "Only official, unmodified builds of MinePhone version 0.5.0 or newer can sign in to the service. Older versions are asked to update",
-        "MinePhone looks through your other mods when the game starts. If one uses or patches MinePhone's code, MinePhone stays off for that session and tells you which mod caused it",
-        "Emoji graphics are Twemoji (CC-BY 4.0), emoji names come from gemoji (MIT)"
+        "Now Playing uses a small helper script on your own computer (PowerShell on Windows, playerctl on Linux). Nothing about it is sent online",
+        "IP Geolocation by DB-IP (https://db-ip.com). Emoji graphics are Twemoji (CC-BY 4.0), emoji names come from gemoji (MIT)"
       ]
     }
   ],
   "gallery": [
     {
-      "src": "/assets/minephone-1.png",
-      "caption": "The home screen: a wallpaper, your apps, a dock at the bottom and your number hidden until you tap it"
+      "src": "/assets/minephone-tc-1.png",
+      "caption": "The home screen, with \"Telecraft\" as your carrier and your number hidden until you tap it"
     },
     {
-      "src": "/assets/minephone-2.png",
-      "caption": "The lock screen shows the time, the weather and biome you are in, and what you missed. Swipe up to unlock"
+      "src": "/assets/minephone-tc-2.png",
+      "caption": "Setup starts by making clear this is a game phone: it cannot call emergency services or real numbers"
     },
     {
-      "src": "/assets/minephone-3.png",
-      "caption": "Or slide the knob from left to right to unlock"
+      "src": "/assets/minephone-tc-3.png",
+      "caption": "Group chats with replies, reactions and pinned messages"
     },
     {
-      "src": "/assets/minephone-4.png",
-      "caption": "Or double tap the padlock: it opens a little more with each tap"
+      "src": "/assets/minephone-tc-4.png",
+      "caption": "Tap a message to react, reply, edit, pin or delete it"
     },
     {
-      "src": "/assets/minephone-5.png",
-      "caption": "Emoji in a chat, with the emoji picker"
+      "src": "/assets/minephone-tc-5.png",
+      "caption": "Voice messages with a waveform you can tap to seek"
     },
     {
-      "src": "/assets/minephone-6.png",
-      "caption": "The Camera app, here with a selfie"
+      "src": "/assets/minephone-tc-6.png",
+      "caption": "Group info: rename it, change the picture, manage members and notifications"
     },
     {
-      "src": "/assets/minephone-7.png",
-      "caption": "Photos arrive marked as verified camera photos"
+      "src": "/assets/minephone-tc-7.png",
+      "caption": "FaceTime: see each other live, in a phone-shaped picture"
     },
     {
-      "src": "/assets/minephone-8.png",
-      "caption": "An incoming call"
+      "src": "/assets/minephone-tc-8.png",
+      "caption": "A group video call"
     },
     {
-      "src": "/assets/minephone-9.png",
-      "caption": "Pick a wallpaper: built-in pictures, your own files or a photo from the Camera app"
+      "src": "/assets/minephone-tc-9.png",
+      "caption": "The Privacy Centre: choose who can message, call and add you to groups"
     },
     {
-      "src": "/assets/minephone-10.png",
-      "caption": "Cookies: a small Cookie Clicker style game with upgrades and golden cookies"
+      "src": "/assets/minephone-tc-10.png",
+      "caption": "The Camera app takes photos, selfies and videos"
     },
     {
-      "src": "/assets/minephone-11.png",
-      "caption": "Do Not Disturb, silent mode, your badge and quiet game volume on calls"
+      "src": "/assets/minephone-tc-11.png",
+      "caption": "Built-in emoji, next to the GIF search"
     },
     {
-      "src": "/assets/minephone-12.png",
-      "caption": "Choose your ringtone and message sound, and copy your microphone and speaker from Simple Voice Chat"
+      "src": "/assets/minephone-tc-12.png",
+      "caption": "The lock screen shows the time, the weather and biome, and what you missed"
+    },
+    {
+      "src": "/assets/minephone-tc-13.png",
+      "caption": "Now Playing shows and controls the music on your computer"
+    },
+    {
+      "src": "/assets/minephone-tc-14.png",
+      "caption": "Cookies: a small clicker game with upgrades and golden cookies"
     }
   ],
   "versions": [
     {
-      "version": "0.5.4",
-      "date": "2026-11-05",
+      "version": "0.8.0",
+      "date": "2026-12-18",
       "channel": "release",
       "changelog": [
-        "New Call Support button in Settings: rings the MinePhone Support line. It is the only number longer than 9 digits the phone will dial, and it shows as MinePhone Support with the MinePhone icon as its picture",
-        "Fixed: on Minecraft 26.3 you could not type in any of the phone's menus",
-        "Fixed: a player whose picture is their Minecraft skin now shows their real skin face on shared contact cards instead of a default Steve (share the contact again to update an old card)"
+        "MinePhone now runs on Telecraft, a phone network shared between approved Minecraft phone mods. You get a new number in your country's real mobile format",
+        "Group chats, message reactions, replies, pins, editing and deleting, and voice messages",
+        "FaceTime, group voice and video calls, videos up to 60 seconds at 720p, and GIFs",
+        "A Privacy Centre to control who can reach you, manage blocks and devices, and save or delete your data",
+        "Vivecraft support: hold the phone in VR and touch it with your finger",
+        "Added Minecraft 26.4. Older MinePhone versions are no longer offered"
       ],
       "files": [
         {
@@ -137,54 +205,63 @@
           "mc": [
             "1.21.11"
           ],
-          "name": "minephone-0.5.4-fabric-1.21.11.jar",
-          "release": "minephone-v0.5.4",
-          "size": 4811562
+          "name": "minephone-0.8.0-fabric-1.21.11.jar",
+          "release": "minephone-v0.8.0",
+          "size": 5194969
         },
         {
           "loader": "fabric",
           "mc": [
             "26.1.1"
           ],
-          "name": "minephone-0.5.4-fabric-26.1.1.jar",
-          "release": "minephone-v0.5.4",
-          "size": 4809266
+          "name": "minephone-0.8.0-fabric-26.1.1.jar",
+          "release": "minephone-v0.8.0",
+          "size": 5189937
         },
         {
           "loader": "fabric",
           "mc": [
             "26.1.2"
           ],
-          "name": "minephone-0.5.4-fabric-26.1.2.jar",
-          "release": "minephone-v0.5.4",
-          "size": 4809267
+          "name": "minephone-0.8.0-fabric-26.1.2.jar",
+          "release": "minephone-v0.8.0",
+          "size": 5189937
         },
         {
           "loader": "fabric",
           "mc": [
             "26.1"
           ],
-          "name": "minephone-0.5.4-fabric-26.1.jar",
-          "release": "minephone-v0.5.4",
-          "size": 4809264
+          "name": "minephone-0.8.0-fabric-26.1.jar",
+          "release": "minephone-v0.8.0",
+          "size": 5189934
         },
         {
           "loader": "fabric",
           "mc": [
             "26.2"
           ],
-          "name": "minephone-0.5.4-fabric-26.2.jar",
-          "release": "minephone-v0.5.4",
-          "size": 4809393
+          "name": "minephone-0.8.0-fabric-26.2.jar",
+          "release": "minephone-v0.8.0",
+          "size": 5190049
         },
         {
           "loader": "fabric",
           "mc": [
             "26.3"
           ],
-          "name": "minephone-0.5.4-fabric-26.3.jar",
-          "release": "minephone-v0.5.4",
-          "size": 4809498
+          "name": "minephone-0.8.0-fabric-26.3.jar",
+          "release": "minephone-v0.8.0",
+          "size": 5190155
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.4"
+          ],
+          "name": "minephone-0.8.0-fabric-26.4.jar",
+          "release": "minephone-v0.8.0",
+          "size": 5193899
         }
       ]
     }
