@@ -206,6 +206,7 @@
           <div class="chips">${(mod.categories || []).map((c) => `<span class="chip">${esc(c)}</span>`).join("")}${side ? `<span class="chip chip-plain">${esc(side)}</span>` : ""}</div>
         </div>
       </header>
+      ${(mod.needs || []).length ? `<ul class="needs" aria-label="Goes with this mod">${mod.needs.map((n) => `<li><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener"><b>${esc(n.name)} ↗</b>${n.note ? `<span>${esc(n.note)}</span>` : ""}</a></li>`).join("")}</ul>` : ""}
       <ul class="stat-row">
         <li><span>Latest version</span><b>v${esc(latest.version)}</b></li>
         <li><span>Downloads</span><b id="st-dl">–</b></li>
@@ -241,7 +242,8 @@
             ${loaders.map((l) => `<div class="loader-block"><b>${esc(loaderName(l))}</b><div class="chips">${mcOf(mod, l).map((v) => `<span class="chip chip-plain">${esc(v)}</span>`).join("")}</div></div>`).join("")}
           </div>
         </aside>
-      </div>`;
+      </div>
+      ${mod.contact ? `<p class="mod-contact">${esc(mod.contact.text || "Contact:")} <a href="mailto:${esc(mod.contact.email)}">${esc(mod.contact.email)}</a></p>` : ""}`;
 
     setupPicker(mod, loaders);
     downloadCount(mod).then((n) => ($("#st-dl").textContent = fmt(n)));

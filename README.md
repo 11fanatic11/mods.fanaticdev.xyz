@@ -54,6 +54,8 @@ Other things you may need:
   "license": "MIT",
   "modrinth": "optional Modrinth project id",
   "links": { "Modrinth": "https://modrinth.com/mod/cool-mod" },
+  "needs": [{ "name": "Oculus", "url": "https://modrinth.com/mod/oculus", "note": "Optional line under the name" }],
+  "contact": { "text": "Questions?", "email": "you@example.com" },
   "description": [
     "A paragraph. Supports **bold**, `code` and [links](https://example.com).",
     { "heading": "Features" },
@@ -73,6 +75,8 @@ Other things you may need:
   ]
 }
 ```
+
+`needs` and `contact` are optional. `needs` shows links to other mods or shader packs right under the mod's title; `contact` shows an email address at the very bottom of its page.
 
 Each file has `loader`, `mc` (a list of Minecraft versions that jar works on), `name`, and exactly one of `release` (a tag in this repo's Releases, the normal case) or `url` (a direct link, for files hosted elsewhere). The newest version containing a matching loader and Minecraft version is what the download picker offers.
 

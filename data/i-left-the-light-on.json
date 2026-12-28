@@ -1,0 +1,134 @@
+{
+  "slug": "i-left-the-light-on",
+  "name": "I Left the Light On",
+  "tagline": "A sad, story-led psychological horror mod. The world you shared with Ozzie is deleted at sunrise.",
+  "icon": "/assets/i-left-the-light-on.png",
+  "side": "Both",
+  "categories": [
+    "Horror",
+    "Story",
+    "Adventure"
+  ],
+  "license": "All Rights Reserved",
+  "links": {},
+  "needs": [
+    {
+      "name": "Oculus",
+      "url": "https://modrinth.com/mod/oculus",
+      "note": "Required mod"
+    },
+    {
+      "name": "Complementary Unbound",
+      "url": "https://modrinth.com/shader/complementary-unbound",
+      "note": "Recommended shader pack"
+    },
+    {
+      "name": "Embeddium",
+      "url": "https://modrinth.com/mod/embeddium",
+      "note": "Required by Oculus"
+    }
+  ],
+  "description": [
+    "A year after the flood, the Minecraft world Dee shared with Ozzie is about to be deleted for inactivity. You have until sunrise.",
+    "**I Left the Light On** is a psychological horror story with a beginning and an end. It takes one sitting, about an hour, and is best played alone with headphones.",
+    {
+      "heading": "What to expect"
+    },
+    {
+      "list": [
+        "A complete story told through cutscenes, places and things people left behind, with a sad ending",
+        "Endless offices, a hallway that keeps coming back, flooded halls and a storybook castle, each in its own small dimension",
+        "Custom characters, lighting, fog, water and screen effects, made with shaders in mind",
+        "Checkpoints, so you can quit and come back"
+      ]
+    },
+    {
+      "heading": "How to install"
+    },
+    {
+      "list": [
+        "Use a **Minecraft 1.20.1** profile with **Forge 47.1** or newer.",
+        "Put this mod, [Oculus](https://modrinth.com/mod/oculus) (1.8.0 or newer) and [Embeddium](https://modrinth.com/mod/embeddium) (0.3.30 or newer) in the `mods` folder. The game won't start the mod without both.",
+        "Recommended: put [Complementary Unbound](https://modrinth.com/shader/complementary-unbound) (any version) in the `shaderpacks` folder. The mod switches it on at the main menu.",
+        "Create a **new single player world**. If Minecraft warns about experimental settings, choose to proceed. The story starts by itself a few seconds after you arrive."
+      ]
+    },
+    {
+      "heading": "Good to know"
+    },
+    {
+      "list": [
+        "While the story runs, the camera stays in first person, the chat is closed and your belongings are put away. You get them back when it ends.",
+        "After the credits, the game closes by itself. That's part of the story, and your world is saved normally first. `closeGameAfterCredits` turns it off.",
+        "The story leaves a few small notes in an `ozzie_was_here` folder inside your game folder, and nowhere else. `storyFiles` turns that off.",
+        "Settings for flashes, screen distortion, dark scenes and fog quality are in `config/leftthelighton-client.toml`."
+      ]
+    },
+    {
+      "heading": "Before you play"
+    },
+    "The story is sad all the way down. It deals with grief, guilt, illness, addiction, disaster and deaths in a family, and has sudden sounds, flashes and screen distortion. There is no gore. If any of it lands badly, [findahelpline.com](https://findahelpline.com) lists people to talk to, by country.",
+    {
+      "heading": "Credits"
+    },
+    {
+      "list": [
+        "The final song is **Subwoofer Lullaby (Slowed)** by krush, after \"Subwoofer Lullaby\" by C418. All rights belong to them. If it's yours and you want it removed, write to the address at the bottom of this page.",
+        "Other music by Kevin MacLeod (incompetech.com), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited to fit.",
+        "\"Living Mice\" by C418 and \"One More Day\" by Lena Raine play from your own copy of Minecraft and aren't included in the download.",
+        "[Every recording, with links and licences](/assets/i-left-the-light-on-credits.txt)"
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/i-left-the-light-on-1.jpg",
+      "caption": "The valley"
+    },
+    {
+      "src": "/assets/i-left-the-light-on-2.jpg",
+      "caption": "The old floor"
+    },
+    {
+      "src": "/assets/i-left-the-light-on-3.jpg",
+      "caption": "The hallway"
+    },
+    {
+      "src": "/assets/i-left-the-light-on-4.jpg",
+      "caption": "The baths"
+    },
+    {
+      "src": "/assets/i-left-the-light-on-5.jpg",
+      "caption": "The castle in the sea"
+    },
+    {
+      "src": "/assets/i-left-the-light-on-6.jpg",
+      "caption": "The gate"
+    }
+  ],
+  "contact": {
+    "text": "Questions, problems or a removal request?",
+    "email": "fanatic@fanaticdev.xyz"
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-28",
+      "channel": "release",
+      "changelog": [
+        "First release"
+      ],
+      "files": [
+        {
+          "loader": "forge",
+          "mc": [
+            "1.20.1"
+          ],
+          "name": "i-left-the-light-on-1.0.0-forge-1.20.1.jar",
+          "release": "i-left-the-light-on-v1.0.0",
+          "size": 38506473
+        }
+      ]
+    }
+  ]
+}

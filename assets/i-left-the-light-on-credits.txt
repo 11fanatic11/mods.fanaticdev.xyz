@@ -1,0 +1,50 @@
+# Credits
+
+Every sound in this mod is a real recording made by someone and shared for reuse. They were trimmed, levelled, filtered or looped to fit; none were generated.
+
+| Used for | Recording | By | Licence |
+|---|---|---|---|
+| ring | [Doorbell-old-tring](https://commons.wikimedia.org/wiki/File:Doorbell-old-tring.ogg) | the uploader | Public domain |
+| static | [Radiostatictstorm](https://commons.wikimedia.org/wiki/File:Radiostatictstorm.wav) | Couch-scratching-cats | CC0 |
+| dead_tone | [US dial tone](https://commons.wikimedia.org/wiki/File:US_dial_tone.ogg) | Edokter | CC0 |
+| drip | [363120 fractalstudios water-trickle](https://commons.wikimedia.org/wiki/File:363120_fractalstudios_water-trickle.wav) | FractalStudios | CC0 |
+| heart | [Heartbeat](https://commons.wikimedia.org/wiki/File:Heartbeat.ogg) | HerbertBoland | CC BY 3.0 |
+| drone | [Kevin MacLeod - Alien Spaceship Atmosphere (cc0)](https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Alien_Spaceship_Atmosphere_(cc0).ogg) | Kevin MacLeod | CC0 |
+| music_valley | [Kevin MacLeod - Bathed in the Light](https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Bathed_in_the_Light.ogg) | Kevin MacLeod | CC BY 3.0 |
+| music_fight | [Kevin MacLeod - Devastation and Revenge](https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Devastation_and_Revenge.ogg) | Kevin MacLeod | CC BY 3.0 |
+| music_dread | [SCP-x4x (Mind Leech) by Kevin MacLeod](https://commons.wikimedia.org/wiki/File:SCP-x4x_(Mind_Leech)_by_Kevin_MacLeod.ogg) | Kevin MacLeod | CC BY 4.0 |
+| music_quay | [SCP-x7x (6th Floor) by Kevin MacLeod](https://commons.wikimedia.org/wiki/File:SCP-x7x_(6th_Floor)_by_Kevin_MacLeod.ogg) | Kevin MacLeod | CC BY 4.0 |
+| music_chase | [Scp X3x (I Am Not OK) by Kevin MacLeod](https://commons.wikimedia.org/wiki/File:Scp_X3x_(I_Am_Not_OK)_by_Kevin_MacLeod.ogg) | Kevin MacLeod | CC BY 4.0 |
+| music_dread | [Spc X2x (Unseen Presence) by Kevin MacLeod](https://commons.wikimedia.org/wiki/File:Spc_X2x_(Unseen_Presence)_by_Kevin_MacLeod.ogg) | Kevin MacLeod | CC BY 4.0 |
+| music_king | [The Voices (MacLeod, Kevin) (ISRC USUAN1100046)](https://commons.wikimedia.org/wiki/File:The_Voices_(MacLeod,_Kevin)_(ISRC_USUAN1100046).oga) | Kevin MacLeod | CC BY 3.0 us |
+| drone_low | [Perseverance rover's SuperCam records wind on Mars](https://commons.wikimedia.org/wiki/File:Perseverance_rover%27s_SuperCam_records_wind_on_Mars.oga) | NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaero | Public domain |
+| broadcast | [Flood warning](https://commons.wikimedia.org/wiki/File:Flood_warning.ogg) | NOAA Weather Radio | Public domain |
+| birds | [The Designer's Choice: Birds Singing Quiet Air Distant Jets](https://archive.org/details/Designers-Choice-Collection-Ambiences) | Nicholas A. Judy | CC0 |
+| bell | [Echo Bong](https://commons.wikimedia.org/wiki/File:Echo_Bong.wav) | Shawn Eary | CC0 |
+| chime | [G19-10-Calm Signal Chime](https://archive.org/details/GOLD_TAPE_19_20_Bells_Buzzers) | USC Cinema / Sunset Editorial collection | CC0 |
+| rain | [Rain against the window](https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg) | cori | Public domain |
+| door | [Closing an old door](https://commons.wikimedia.org/wiki/File:Closing_an_old_door.ogg) | ezwa | Public domain |
+| splash | [Bathtub water splashes](https://commons.wikimedia.org/wiki/File:Bathtub_water_splashes.ogg) | gradha | Public domain |
+| breath | [Breathing man](https://commons.wikimedia.org/wiki/File:Breathing_man.ogg) | hugh | Public domain |
+| siren | [Toulouse, Occitanie, France - sirene d'alerte numero 1](https://archive.org/details/aporee_74046_86614) | radio aporee contributor Claire Sauvaget | Public domain |
+| flow | [Joneliškės, Lithuania, flooded river](https://archive.org/details/aporee_59130_67857) | radio aporee contributor alas23/sala | Public domain |
+| crickets | [H2C3+CR Lone Pine, CA, USA - Crickets on Owen's River Bank](https://archive.org/details/aporee_58249_66809) | radio aporee contributor dlee | Public domain |
+| hum | [Dishwasher end droning hissing humming](https://commons.wikimedia.org/wiki/File:Dishwasher_end_droning_hissing_humming.ogg) | stephan | Public domain |
+| sting | [Dreadful jarring of dis](https://commons.wikimedia.org/wiki/File:Dreadful_jarring_of_dis.ogg) | stephan | Public domain |
+| lift | [Elevator door closing](https://commons.wikimedia.org/wiki/File:Elevator_door_closing.ogg) | stephan | Public domain |
+| knock | [Knocking on wood or door](https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg) | stephan | Public domain |
+| groan | [Metal cabinet door jarring](https://commons.wikimedia.org/wiki/File:Metal_cabinet_door_jarring.ogg) | stephan | Public domain |
+| slam | [Springlocked cellar door](https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg) | stephan | Public domain |
+| storm | [Storm thunderbolts](https://commons.wikimedia.org/wiki/File:Storm_thunderbolts.ogg) | stephan | Public domain |
+| keys | [Typing fast](https://commons.wikimedia.org/wiki/File:Typing_fast.ogg) | stephan | Public domain |
+| sting | [giant machine 0001](https://archive.org/details/710593-strangehorizon-giltbronze-rain-2-13nov-2023) | strangehorizon | CC0 |
+| switch | [rustic door latch](https://archive.org/details/710593-strangehorizon-giltbronze-rain-2-13nov-2023) | strangehorizon | CC0 |
+| thump | [studio floor stomps](https://archive.org/details/710593-strangehorizon-giltbronze-rain-2-13nov-2023) | strangehorizon | CC0 |
+| pickup | [phone-pickup](https://archive.org/details/phone-auldhame) | the maker of Auldhame | CC0 |
+| music_end | Subwoofer Lullaby (Slowed) | krush, after "Subwoofer Lullaby" by C418 (Daniel Rosenfeld) | All rights belong to krush and C418. It will be removed if they ask: fanatic@fanaticdev.xyz |
+| hold_tinny, hold_full | Living Mice | C418 (Daniel Rosenfeld) | Part of Minecraft, played from the player's own game files and not included here |
+| music_sad | One More Day | Lena Raine | Part of Minecraft, played from the player's own game files and not included here |
+
+Paper, clicks, ignition, thunder, wind, underwater, roar, heavy footsteps and similar small sounds are Minecraft's own files, used by reference and not included here.
+
+Kevin MacLeod's music (incompetech.com) is licensed under Creative Commons: By Attribution [3.0](https://creativecommons.org/licenses/by/3.0/) or [4.0](https://creativecommons.org/licenses/by/4.0/) as listed. Recordings under CC BY-SA stay under CC BY-SA here, edited versions included.
