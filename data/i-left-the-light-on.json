@@ -112,6 +112,29 @@
   },
   "versions": [
     {
+      "version": "1.0.1",
+      "date": "2026-12-28",
+      "channel": "release",
+      "changelog": [
+        "Fixed the game sometimes staying on a black screen after the credits instead of closing. If anything gets stuck, your world is saved and the game still closes",
+        "New `/chapter` command: once you've finished the story, go back to any part of it, in any world",
+        "After the story, your home is now Dee's room from the opening. The door leads out into your world, with your belongings. If you'd already been playing in that world, you go back to where you were instead",
+        "The title bar of the game's window now follows the story while you're in a world",
+        "Fixed a character's legs going through a bench"
+      ],
+      "files": [
+        {
+          "loader": "forge",
+          "mc": [
+            "1.20.1"
+          ],
+          "name": "i-left-the-light-on-1.0.1-forge-1.20.1.jar",
+          "release": "i-left-the-light-on-v1.0.1",
+          "size": 38526073
+        }
+      ]
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-28",
       "channel": "release",
