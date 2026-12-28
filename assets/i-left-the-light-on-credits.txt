@@ -1,6 +1,8 @@
 # Credits
 
-Every sound in this mod is a real recording made by someone and shared for reuse. They were trimmed, levelled, filtered or looped to fit; none were generated.
+Apart from the voices on the phones, every sound in this mod is a real recording made by someone and shared for reuse. They were trimmed, levelled, filtered or looped to fit; none were generated.
+
+The voices on the phones (C.A.L.M., the voicemail and the other automated lines) are text-to-speech made for this mod by Fanatic, then put through a telephone codec.
 
 | Used for | Recording | By | Licence |
 |---|---|---|---|

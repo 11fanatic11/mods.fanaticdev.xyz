@@ -50,7 +50,7 @@
         "Use a **Minecraft 1.20.1** profile with **Forge 47.1** or newer.",
         "Put this mod, [Oculus](https://modrinth.com/mod/oculus) (1.8.0 or newer) and [Embeddium](https://modrinth.com/mod/embeddium) (0.3.30 or newer) in the `mods` folder. The game won't start the mod without both.",
         "Recommended: put [Complementary Unbound](https://modrinth.com/shader/complementary-unbound) (any version) in the `shaderpacks` folder. The mod switches it on at the main menu.",
-        "Create a **new single player world**. If Minecraft warns about experimental settings, choose to proceed. The story starts by itself a few seconds after you arrive."
+        "Choose **Play** on the main menu. It makes a world for the story, which starts by itself a few seconds after you arrive."
       ]
     },
     {
@@ -61,7 +61,8 @@
         "While the story runs, the camera stays in first person, the chat is closed and your belongings are put away. You get them back when it ends.",
         "After the credits, the game closes by itself. That's part of the story, and your world is saved normally first. `closeGameAfterCredits` turns it off.",
         "The story leaves a few small notes in an `ozzie_was_here` folder inside your game folder, and nowhere else. `storyFiles` turns that off.",
-        "Settings for flashes, screen distortion, dark scenes and fog quality are in `config/leftthelighton-client.toml`."
+        "The mod replaces the main menu. To get Minecraft's own back, with your other worlds and multiplayer, set `customMainMenu` to false in `config/leftthelighton-client.toml`.",
+        "Settings for flashes, screen distortion, dark scenes, fog quality and the yellow dot are in `config/leftthelighton-client.toml`."
       ]
     },
     {
@@ -111,6 +112,27 @@
     "email": "fanatic@fanaticdev.xyz"
   },
   "versions": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-28",
+      "channel": "release",
+      "changelog": [
+        "The phones have voices: every automated message you hear on a call is now spoken",
+        "A yellow dot always shows where to go next, from any distance and through walls. When it's behind you, it waits at the edge of the screen. To turn it off, set `alwaysShowGoalDot` to false in `config/leftthelighton-client.toml`",
+        "New main menu with Play, New Game, Options and Quit Game. Play carries on in the world you played last, and New Game starts again without deleting it. To get Minecraft's own menu back, with your other worlds and multiplayer, set `customMainMenu` to false in the same file"
+      ],
+      "files": [
+        {
+          "loader": "forge",
+          "mc": [
+            "1.20.1"
+          ],
+          "name": "i-left-the-light-on-1.1.0-forge-1.20.1.jar",
+          "release": "i-left-the-light-on-v1.1.0",
+          "size": 42470978
+        }
+      ]
+    },
     {
       "version": "1.0.2",
       "date": "2026-12-28",
