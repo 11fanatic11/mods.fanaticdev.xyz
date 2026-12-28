@@ -112,6 +112,30 @@
   },
   "versions": [
     {
+      "version": "1.0.2",
+      "date": "2026-12-28",
+      "channel": "release",
+      "changelog": [
+        "Minecraft's own background music is now kept off, so only the mod's music plays. The Music slider stays at 0 while the mod is installed. To use it again, set `keepMinecraftMusicOff` to false in `config/leftthelighton-client.toml`",
+        "Fixed signs, a platform and a character sunk into the ground at the start of Ozzie and Dee's world",
+        "Fixed posters, a drawing, a coat, beds and a lantern floating in mid-air or hanging in the wrong place",
+        "Fixed a furnace, chests and a barrel facing into the wall",
+        "Fixed a view from inside a mattress in one scene, and a character leaning the wrong way in another",
+        "Fixed a label showing on the wrong object, and a cake that wasn't missing its slice"
+      ],
+      "files": [
+        {
+          "loader": "forge",
+          "mc": [
+            "1.20.1"
+          ],
+          "name": "i-left-the-light-on-1.0.2-forge-1.20.1.jar",
+          "release": "i-left-the-light-on-v1.0.2",
+          "size": 38536497
+        }
+      ]
+    },
+    {
       "version": "1.0.1",
       "date": "2026-12-28",
       "channel": "release",
