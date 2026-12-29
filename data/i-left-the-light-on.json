@@ -113,6 +113,26 @@
   },
   "versions": [
     {
+      "version": "1.1.1",
+      "date": "2026-12-29",
+      "channel": "release",
+      "changelog": [
+        "Cutscenes no longer show missing land at a low render distance. Land now loads around the camera when it's far from you",
+        "The story always shows at least 8 chunks, even if your render distance is lower. Your own setting isn't changed"
+      ],
+      "files": [
+        {
+          "loader": "forge",
+          "mc": [
+            "1.20.1"
+          ],
+          "name": "i-left-the-light-on-1.1.1-forge-1.20.1.jar",
+          "release": "i-left-the-light-on-v1.1.1",
+          "size": 42480128
+        }
+      ]
+    },
+    {
       "version": "1.1.0",
       "date": "2026-12-28",
       "channel": "release",
