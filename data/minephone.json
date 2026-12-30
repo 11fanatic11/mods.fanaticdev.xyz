@@ -1,7 +1,7 @@
 {
   "slug": "minephone",
   "name": "MinePhone",
-  "tagline": "A working phone for Minecraft on the Telecraft network: calls, group chats, FaceTime, video, voice messages and texts.",
+  "tagline": "A working phone for Minecraft on the Telecraft network: calls, group chats, FaceTime, video, voice messages, texts and a web browser.",
   "icon": "/assets/minephone.png",
   "side": "Client",
   "categories": [
@@ -16,18 +16,15 @@
     "Press **K** (you can change the key in Controls) and the phone slides up from the bottom right of the screen. When a text or a call comes in, the top of the phone pops up so you can see who it is.",
     "**Do not use MinePhone to call emergency services or real phone numbers.** It only reaches other Telecraft phones. In an emergency, use a real telephone.",
     {
-      "heading": "New in 0.8.0"
+      "heading": "New in 0.9.0"
     },
     {
       "list": [
-        "**Telecraft**: a new phone network, with numbers in your country's real mobile format",
-        "**Group chats** with names, pictures, admins and invitations, plus reactions, replies, pinned messages, editing and deleting",
-        "**Voice messages** with a waveform, seeking and 1x, 1.5x or 2x playback",
-        "**FaceTime** and **group calls**, voice or video, for up to 8 people",
-        "**Videos** up to 60 seconds at 720p, and **GIFs**",
-        "A **Privacy Centre**",
-        "**Vivecraft** support: hold the phone in VR and touch it with your finger",
-        "**Minecraft 26.4** support"
+        "A **web browser**, with tabs, Google search, saved sign-ins and downloads",
+        "**Full screen video**, like on a real phone",
+        "**Landscape** mode, a size button, and a pin that keeps the phone up while you walk",
+        "**Tappable links** in messages, with inappropriate ones blocked",
+        "**NeoForge 1.21.1** support"
       ]
     },
     {
@@ -68,6 +65,19 @@
       ]
     },
     {
+      "heading": "Web browser"
+    },
+    "The Browser app needs the free [Rinku](https://modrinth.com/mod/rinku) mod, which downloads Chromium (about 190 MB) the first time. Rinku has no build for Minecraft 26.1.0.",
+    {
+      "list": [
+        "Tap and swipe like on a phone, with tabs, history, bookmarks and **Google** search",
+        "Sites keep you signed in, and passwords can be saved on your computer, encrypted",
+        "**Full screen video** hides the status and address bars. **Downloads** open your computer's Save window",
+        "Adult, gambling, gore, IP-grabber and scam sites are blocked, using a built-in list that cannot catch everything",
+        "Pages do not load when the phone has No Service"
+      ]
+    },
+    {
       "heading": "Privacy and safety"
     },
     {
@@ -84,6 +94,8 @@
     },
     {
       "list": [
+        "**Landscape**, resizing, and keeping the phone on screen while you play",
+        "MinePhone is off at the main menu: it only works while you are in a world or on a server",
         "A camera with selfies and a timer, and a full-window photo viewer",
         "A lock screen (swipe up, slide or double tap) with the weather and biome, and wallpapers including your own pictures",
         "**Now Playing**: see and control the music on your computer (Windows and Linux)",
@@ -96,7 +108,7 @@
     {
       "heading": "Vivecraft"
     },
-    "Playing standing up in VR, the phone sits in your off hand and you touch it with the fingertip of your other hand: push to tap, slide to scroll or unlock. Text boxes open the VR keyboard. Bind the MinePhone key in Vivecraft to open it. Seated mode keeps the normal floating screen.",
+    "Playing standing up in VR, the phone sits in your off hand: point with your other hand and pull the trigger to tap. Touching it with your fingertip can be turned on in Settings. Text boxes open the VR keyboard, and MinePhone can be bound in Vivecraft's radial menu. Seated mode keeps the normal floating screen.",
     {
       "heading": "What you need"
     },
@@ -106,7 +118,7 @@
         "No VPN or proxy: Telecraft refuses them, so turn yours off to use the phone",
         "An internet connection. There is nothing to install on servers",
         "A microphone and speakers or a headset for calls and voice messages",
-        "**Fabric** and **Fabric API**. Pick your Minecraft version to get the right file"
+        "**Fabric** with **Fabric API**, or **NeoForge 1.21.1**. Pick your Minecraft version to get the right file"
       ]
     },
     {
@@ -123,6 +135,7 @@
         "On a FaceTime or video call, the other people see your game world and character live",
         "Only official, unmodified builds of MinePhone can sign in",
         "There is no echo cancellation, so a headset sounds much better than speakers",
+        "Web pages are loaded by your own computer, so the sites you visit see your internet address",
         "Now Playing uses a small helper script on your own computer (PowerShell on Windows, playerctl on Linux). Nothing about it is sent online",
         "IP Geolocation by DB-IP (https://db-ip.com). Emoji graphics are Twemoji (CC-BY 4.0), emoji names come from gemoji (MIT)"
       ]
@@ -187,6 +200,96 @@
     }
   ],
   "versions": [
+    {
+      "version": "0.9.0",
+      "date": "2026-12-30",
+      "channel": "release",
+      "changelog": [
+        "Web browser app (add the free Rinku mod): tabs, bookmarks, Google search, saved sign-ins and passwords, and downloads that open your computer's Save window",
+        "Full screen video like a phone's: the video's full screen button turns the phone sideways, and turning the phone on YouTube fills the screen",
+        "Landscape mode, a size button, and a pin that keeps the phone on screen while you walk",
+        "Links in messages can be tapped. Adult, gambling, gore and scam links are blocked in messages and the browser",
+        "An incoming or outgoing call pauses web pages, videos, voice messages and music",
+        "MinePhone is now off at the main menu, and calls end when you leave a world or server",
+        "New: NeoForge 1.21.1",
+        "Vivecraft: the cursor is the default (touch is a setting), the phone opens from the radial menu, and VR FaceTime films from the phone in your hand",
+        "Fixed chunks flickering during FaceTime with Sodium 0.9"
+      ],
+      "files": [
+        {
+          "loader": "fabric",
+          "mc": [
+            "1.21.11"
+          ],
+          "name": "minephone-0.9.0-fabric-1.21.11.jar",
+          "release": "minephone-v0.9.0",
+          "size": 5324430
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.1.1"
+          ],
+          "name": "minephone-0.9.0-fabric-26.1.1.jar",
+          "release": "minephone-v0.9.0",
+          "size": 5318591
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.1.2"
+          ],
+          "name": "minephone-0.9.0-fabric-26.1.2.jar",
+          "release": "minephone-v0.9.0",
+          "size": 5318592
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.1"
+          ],
+          "name": "minephone-0.9.0-fabric-26.1.jar",
+          "release": "minephone-v0.9.0",
+          "size": 5318589
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.2"
+          ],
+          "name": "minephone-0.9.0-fabric-26.2.jar",
+          "release": "minephone-v0.9.0",
+          "size": 5318706
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.3"
+          ],
+          "name": "minephone-0.9.0-fabric-26.3.jar",
+          "release": "minephone-v0.9.0",
+          "size": 5319141
+        },
+        {
+          "loader": "fabric",
+          "mc": [
+            "26.4"
+          ],
+          "name": "minephone-0.9.0-fabric-26.4.jar",
+          "release": "minephone-v0.9.0",
+          "size": 5321395
+        },
+        {
+          "loader": "neoforge",
+          "mc": [
+            "1.21.1"
+          ],
+          "name": "minephone-0.9.0-neoforge-1.21.1.jar",
+          "release": "minephone-v0.9.0",
+          "size": 5325930
+        }
+      ]
+    },
     {
       "version": "0.8.0",
       "date": "2026-12-18",
